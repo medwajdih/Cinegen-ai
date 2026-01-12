@@ -1,0 +1,5 @@
+{
+  "name": "CinéGen AI",
+  "description": "Un studio de production vidéo IA générant des clips de qualité cinématographique à partir de simples descriptions textuelles.",
+  "requestFramePermissions": []
+}
